@@ -32,11 +32,11 @@ class Demo:
     def __del__(self):
         print("Object is being destroyed")
 
-# Create an object
+ #Create an object
 
 obj = Demo()
 
-# Delete the object
+#Delete the object
 
 del obj
 
